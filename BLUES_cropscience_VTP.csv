@@ -1,0 +1,1306 @@
+Year,Location,model,Name1,predicted.value,std.error,status,weight,Experiment.Name,ME
+2018,Almira,alpha lattice,AP Coachman,51.78588363,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,AP Mondovi CL2,42.06524328,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Diva,43.35285927,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Hedge CL ,46.80317984,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,JD,52.32421897,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Louise,41.92696633,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Melba,45.85922673,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Ryan,48.60145677,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,SY Saltese,42.73279694,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Seahawk,42.20539611,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Tekoa,44.5370732,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,WA 8297 CL ,43.76623302,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,WB 1035CL ,43.80814414,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,WB6121,49.46673808,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,WB6341,49.32583271,2.955051609,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Almira,alpha lattice,Whit,50.18174583,2.957129145,Estimable,0.137943557,2018 SW Spring ALM,12to16
+2018,Bickleton,alpha lattice,AP Coachman,25.13462617,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,AP Mondovi CL2,22.00272069,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Diva,24.81011005,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Hedge CL ,27.63325132,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,JD,28.99309696,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Louise,27.52882305,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Melba,26.35891511,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Ryan,28.01000788,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,SY Saltese,26.41741277,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Seahawk,19.96971922,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Tekoa,25.16890969,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,WA 8297 CL ,24.76230727,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,WB 1035CL ,27.01691251,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,WB6121,28.57480157,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,WB6341,28.4006918,1.265161554,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Bickleton,alpha lattice,Whit,28.56262001,1.266162199,Estimable,0.813941235,2018 SW Spring BIK,<12
+2018,Dayton,alpha lattice,AP Coachman,61.62566326,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,AP Mondovi CL2,41.79584719,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Diva,56.35048167,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Hedge CL ,57.82246494,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,JD,57.4751653,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Louise,60.58306663,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Melba,59.68857245,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Ryan,64.6676975,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,SY Saltese,51.01493828,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Seahawk,54.07353055,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Tekoa,52.1678486,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,WA 8297 CL ,57.9076796,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,WB 1035CL ,53.73716915,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,WB6121,56.3470266,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,WB6341,60.62330474,2.30228273,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Dayton,alpha lattice,Whit,56.8928429,2.302298166,Estimable,0.189306434,2018 SW Spring DTN,16to20
+2018,Endicott,alpha lattice,AP Coachman,75.7114644,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,AP Mondovi CL2,66.38751855,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Diva,72.8504645,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Hedge CL ,70.26156682,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,JD,68.99224768,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Louise,63.56827493,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Melba,74.98698522,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Ryan,77.86147117,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,SY Saltese,68.2278169,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Seahawk,74.06842211,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Tekoa,71.81030516,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,WA 8297 CL ,68.99114695,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,WB 1035CL ,64.31566401,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,WB6121,71.64091704,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,WB6341,76.90821834,3.840671918,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Endicott,alpha lattice,Whit,75.79825557,3.841364887,Estimable,0.070474724,2018 SW Spring END,12to16
+2018,Fairfield,alpha lattice,AP Coachman,63.80263873,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,AP Mondovi CL2,55.23197047,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Diva,56.11608472,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Hedge CL ,56.93346341,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,JD,57.15524809,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Louise,60.90266635,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Melba,55.4058559,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Ryan,64.25816419,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,SY Saltese,50.28959904,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Seahawk,57.29925555,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Tekoa,62.73638319,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,WA 8297 CL ,54.50301499,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,WB 1035CL ,55.9048604,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,WB6121,57.55663599,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,WB6341,64.92183206,2.203702848,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Fairfield,alpha lattice,Whit,63.72283242,2.205504829,Estimable,0.288508859,2018 SW Spring FAF,>20
+2018,Farmington,alpha lattice,AP Coachman,85.95155961,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,AP Mondovi CL2,81.87139419,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Diva,86.07677621,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Hedge CL ,84.78285958,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,JD,85.25156402,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Louise,87.90454409,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Melba,86.80394414,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Ryan,95.36407363,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,SY Saltese,76.23592117,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Seahawk,83.38098622,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Tekoa,91.80019082,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,WA 8297 CL ,79.75959139,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,WB 1035CL ,73.36238625,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,WB6121,76.53418068,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,WB6341,87.19789442,1.777887169,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Farmington,alpha lattice,Whit,85.9527899,1.778316621,Estimable,0.332608629,2018 SW Spring FAR,>20
+2018,Horse Heaven,alpha lattice,AP Coachman,40.79599861,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,AP Mondovi CL2,32.79683707,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Diva,35.38990301,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Hedge CL ,38.14780698,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,JD,37.83323493,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Louise,37.27698352,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Melba,41.51745662,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Ryan,34.56768431,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,SY Saltese,31.69910832,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Seahawk,40.34060241,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Tekoa,39.08522919,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,WA 8297 CL ,36.07925925,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,WB 1035CL ,38.13609009,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,WB6121,35.13024525,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,WB6341,38.294116,2.257821076,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Horse Heaven,alpha lattice,Whit,36.57965913,2.258891487,Estimable,0.216855685,2018 SW Spring HH,<12
+2018,Lamont,alpha lattice,AP Coachman,44.79368019,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,AP Mondovi CL2,36.88889583,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Diva,44.47120408,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Hedge CL ,41.55431707,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,JD,45.85863421,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Louise,44.64054964,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Melba,37.36090474,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Ryan,43.09022238,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,SY Saltese,36.86577797,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Seahawk,38.28930611,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Tekoa,41.17028161,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,WA 8297 CL ,38.43782144,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,WB 1035CL ,36.36289664,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,WB6121,37.15665808,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,WB6341,42.29029107,3.072218242,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lamont,alpha lattice,Whit,36.30761664,3.074585786,Estimable,0.13451665,2018 SW Spring LAM,12to16
+2018,Lind,alpha lattice,AP Coachman,49.86394659,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,AP Mondovi CL2,42.66573709,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Diva,50.80528508,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Hedge CL ,49.18538231,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,JD,49.76413451,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Louise,52.07548444,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Melba,54.20407825,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Ryan,44.92095016,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,SY Saltese,45.94712158,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Seahawk,45.59389434,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Tekoa,50.02724176,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,WA 8297 CL ,50.3101529,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,WB 1035CL ,43.88405847,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,WB6121,43.69258166,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,WB6341,47.67972421,1.605919076,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Lind,alpha lattice,Whit,47.72599328,1.606956429,Estimable,0.453780682,2018 SW Spring LND,<12
+2018,Mayview,alpha lattice,AP Coachman,72.43471269,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,AP Mondovi CL2,59.75857066,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Diva,62.2028611,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Hedge CL ,62.1706613,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,JD,65.27927344,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Louise,65.00058496,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Melba,68.75491832,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Ryan,65.14523518,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,SY Saltese,57.93562437,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Seahawk,68.02396665,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Tekoa,65.55712804,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,WA 8297 CL ,65.86380772,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,WB 1035CL ,59.07823638,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,WB6121,60.70827568,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,WB6341,65.52702523,3.374358698,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Mayview,alpha lattice,Whit,64.80630051,3.374843564,Estimable,0.090690316,2018 SW Spring MVW,16to20
+2018,Palouse,alpha lattice,AP Coachman,85.79642968,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,AP Mondovi CL2,86.68561197,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Diva,94.32734662,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Hedge CL ,86.59726049,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,JD,83.72368127,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Louise,93.59427757,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Melba,92.39337777,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Ryan,94.42556161,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,SY Saltese,79.51364876,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Seahawk,94.08072046,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Tekoa,99.54876998,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,WA 8297 CL ,79.20936507,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,WB 1035CL ,69.56411535,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,WB6121,85.93071643,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,WB6341,78.09586221,4.050588002,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Palouse,alpha lattice,Whit,80.0569743,4.051294835,Estimable,0.063291118,2018 SW Spring PAL,>20
+2018,Plaza,alpha lattice,AP Coachman,79.62304199,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,AP Mondovi CL2,69.30553985,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Diva,76.97415178,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Hedge CL ,74.92998415,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,JD,72.93284057,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Louise,82.75160344,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Melba,78.20018962,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Ryan,79.39772624,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,SY Saltese,75.47105387,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Seahawk,73.77448555,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Tekoa,85.30697845,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,WA 8297 CL ,77.93738192,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,WB 1035CL ,59.95606394,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,WB6121,64.49938527,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,WB6341,79.00812375,2.927768514,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Plaza,alpha lattice,Whit,76.70524164,2.930072968,Estimable,0.15114005,2018 SW Spring PLZ,16to20
+2018,Pullman,alpha lattice,AP Coachman,81.92973855,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,AP Mondovi CL2,88.61421974,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Diva,77.8729576,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Hedge CL ,90.88529171,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,JD,91.5870567,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Louise,78.34734647,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Melba,91.26330414,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Ryan,102.9295268,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,SY Saltese,75.02761179,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Seahawk,98.7165004,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Tekoa,90.96992318,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,WA 8297 CL ,94.25848585,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,WB 1035CL ,56.43829729,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,WB6121,86.03384248,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,WB6341,75.57367578,2.585284952,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Pullman,alpha lattice,Whit,82.6581299,2.587360081,Estimable,0.199049,2018 SW Spring PUL,>20
+2018,Reardan,alpha lattice,AP Coachman,41.91702775,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,AP Mondovi CL2,39.59124808,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Diva,44.82319203,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Hedge CL ,42.43699134,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,JD,39.36640764,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Louise,45.1722592,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Melba,42.53823698,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Ryan,43.00424042,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,SY Saltese,39.35236448,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Seahawk,44.50197376,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Tekoa,42.90164797,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,WA 8297 CL ,37.21933366,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,WB 1035CL ,33.49755732,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,WB6121,36.3557,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,WB6341,38.09206039,2.730905025,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,Reardan,alpha lattice,Whit,38.20909404,2.732278292,Estimable,0.149380712,2018 SW Spring RER,12to16
+2018,St. John,alpha lattice,AP Coachman,98.94246336,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,AP Mondovi CL2,83.68705926,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Diva,88.5327411,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Hedge CL ,86.05034181,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,JD,87.1510905,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Louise,97.66799373,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Melba,93.78426773,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Ryan,95.50048269,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,SY Saltese,89.12347063,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Seahawk,91.09345162,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Tekoa,97.43108339,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,WA 8297 CL ,87.46587688,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,WB 1035CL ,81.19121997,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,WB6121,83.3481069,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,WB6341,92.9873541,2.891356368,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,St. John,alpha lattice,Whit,93.91774633,2.893469234,Estimable,0.146699039,2018 SW Spring STJ,16to20
+2018,Walla Walla,alpha lattice,AP Coachman,83.62756152,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,AP Mondovi CL2,79.41984498,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Diva,82.33574907,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Hedge CL ,67.29404857,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,JD,66.25159443,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Louise,80.59042824,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Melba,62.42539186,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Ryan,87.22150069,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,SY Saltese,64.62865007,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Seahawk,85.73111777,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Tekoa,85.62337103,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,WA 8297 CL ,82.17393157,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,WB 1035CL ,73.71955995,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,WB6121,76.00448756,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,WB6341,82.50773369,1.69279769,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2018,Walla Walla,alpha lattice,Whit,83.51309965,1.69406752,Estimable,0.434488925,2018 SW Spring WAL,16to20
+2019,Almira,alpha lattice,AP Coachman,49.6430118,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,AP Mondovi CL2,46.20420466,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Diva,48.50427233,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Hedge CL ,43.31751554,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,JD,43.44858503,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Louise,46.23724372,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Melba,49.85237221,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Ryan,53.92019732,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,SY Saltese,47.54028513,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Seahawk,48.72545614,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Tekoa,49.79093764,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,WA 8297 CL ,44.22292368,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,WB 1035CL ,43.73852153,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,WB6121,47.38109544,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,WB6341,49.8124195,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,Whit,50.32925368,2.119273032,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Almira,alpha lattice,YSC 603,37.9733667,2.118317071,Estimable,0.244934955,2019 SW Spring ALM,12to16
+2019,Bickleton,alpha lattice,AP Coachman,36.96224876,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,AP Mondovi CL2,36.41643103,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Diva,40.6770428,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Hedge CL ,35.65566035,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,JD,32.92364135,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Louise,40.04453709,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Melba,36.87118789,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Ryan,39.75179587,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,SY Saltese,35.03844848,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Seahawk,37.75282006,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Tekoa,36.52234673,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,WA 8297 CL ,32.73246594,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,WB 1035CL ,35.5294162,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,WB6121,35.36660232,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,WB6341,39.75221998,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,Whit,39.59410166,2.515952338,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Bickleton,alpha lattice,YSC 603,40.45060497,2.5149905,Estimable,0.170996218,2019 SW Spring BIK,<12
+2019,Dayton,alpha lattice,AP Coachman,59.93333224,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,AP Mondovi CL2,49.46666712,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Diva,52.53333038,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Hedge CL ,58.5333335,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,JD,54.96666833,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Louise,48.53333376,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Melba,60.26666726,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Ryan,60.83333419,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,SY Saltese,54.70000042,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Seahawk,54.8999995,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Tekoa,57.46666686,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,WA 8297 CL ,41.63333562,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,WB 1035CL ,50.66666601,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,WB6121,51.50000067,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,WB6341,59.80000112,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,Whit,59.43333357,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Dayton,alpha lattice,YSC 603,56.56666515,2.639255798,Estimable,0.143561184,2019 SW Spring DTN,16to20
+2019,Endicott,alpha lattice,AP Coachman,60.26117718,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,AP Mondovi CL2,58.35299642,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Diva,68.52596985,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Hedge CL ,61.30298708,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,JD,60.47347355,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Louise,71.50545411,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Melba,61.83033531,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Ryan,58.59172382,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,SY Saltese,67.60403193,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Seahawk,62.33555187,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Tekoa,63.40992131,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,WA 8297 CL ,65.48525963,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,WB 1035CL ,47.87989665,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,WB6121,54.54190178,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,WB6341,61.21677352,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,Whit,61.48469535,6.115567918,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Endicott,alpha lattice,YSC 603,51.70380127,6.110932491,Estimable,0.033590755,2019 SW Spring END,12to16
+2019,Fairfield,alpha lattice,AP Coachman,59.90421237,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,AP Mondovi CL2,51.62863131,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Diva,60.33569195,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Hedge CL ,48.19763368,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,JD,52.73207463,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Louise,56.94030046,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Melba,40.60448506,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Ryan,62.627586,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,SY Saltese,46.35772509,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Seahawk,68.728632,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Tekoa,60.46031978,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,WA 8297 CL ,60.40714889,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,WB 1035CL ,54.68056238,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,WB6121,64.67145125,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,WB6341,54.79895955,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,Whit,62.62750081,5.505083076,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Fairfield,alpha lattice,YSC 603,51.31225688,5.500578979,Estimable,0.046820076,2019 SW Spring FAF,>20
+2019,Farmington,alpha lattice,AP Coachman,71.98058619,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,AP Mondovi CL2,66.30586854,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Diva,60.77863889,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Hedge CL ,69.07364326,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,JD,58.38886746,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Louise,61.83566579,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Melba,72.82326535,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Ryan,74.77155854,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,SY Saltese,56.82083648,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Seahawk,76.83309407,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Tekoa,77.27518595,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,WA 8297 CL ,65.81067228,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,WB 1035CL ,67.83748693,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,WB6121,63.68398251,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,WB6341,78.95973389,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,Whit,72.1943277,2.397510307,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Farmington,alpha lattice,YSC 603,63.40969427,2.396377259,Estimable,0.192440176,2019 SW Spring FAR,>20
+2019,Horse Heaven,alpha lattice,AP Coachman,25.7866412,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,AP Mondovi CL2,18.99400227,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Diva,23.11279248,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Hedge CL ,21.73807539,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,JD,23.75542643,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Louise,22.73591207,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Melba,25.26676123,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Ryan,21.56081314,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,SY Saltese,22.79787647,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Seahawk,23.22702665,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Tekoa,24.05778559,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,WA 8297 CL ,22.94177708,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,WB 1035CL ,18.64722312,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,WB6121,21.88480873,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,WB6341,23.19828434,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,Whit,22.3914808,1.09849676,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Horse Heaven,alpha lattice,YSC 603,21.20281783,1.097827915,Estimable,0.956601292,2019 SW Spring HH,<12
+2019,Lamont,alpha lattice,AP Coachman,42.4779934,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,AP Mondovi CL2,36.59004977,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Diva,44.92138346,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Hedge CL ,34.08673095,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,JD,34.99497852,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Louise,44.94153947,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Melba,35.68433268,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Ryan,37.58214723,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,SY Saltese,37.23331459,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Seahawk,30.39344913,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Tekoa,31.35311863,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,WA 8297 CL ,38.89237038,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,WB 1035CL ,36.52372769,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,WB6121,38.63085148,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,WB6341,37.29669488,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,Whit,38.04730162,2.193127522,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lamont,alpha lattice,YSC 603,31.16537764,2.191744412,Estimable,0.242082155,2019 SW Spring LAM,12to16
+2019,Lind,alpha lattice,AP Coachman,30.2149517,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,AP Mondovi CL2,24.39187365,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Diva,32.02797101,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Hedge CL ,28.9161733,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,JD,26.41887018,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Louise,30.52843613,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Melba,34.08178436,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Ryan,29.27509096,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,SY Saltese,30.25143533,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Seahawk,29.22367301,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Tekoa,29.32992293,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,WA 8297 CL ,32.77850972,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,WB 1035CL ,29.45162653,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,WB6121,28.06457674,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,WB6341,30.74420433,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,Whit,30.26871697,1.225400741,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Lind,alpha lattice,YSC 603,25.08108717,1.224867836,Estimable,0.729681777,2019 SW Spring LND,<12
+2019,Mayview,alpha lattice,AP Coachman,69.96206075,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,AP Mondovi CL2,55.28159713,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Diva,67.23588078,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Hedge CL ,61.62421435,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,JD,59.15773352,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Louise,64.53297674,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Melba,68.73589097,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Ryan,59.09650738,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,SY Saltese,64.0874775,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Seahawk,62.85870733,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Tekoa,65.63510181,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,WA 8297 CL ,62.80975225,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,WB 1035CL ,57.89873095,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,WB6121,57.26697366,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,WB6341,68.79326135,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,Whit,62.69151488,2.948101476,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Mayview,alpha lattice,YSC 603,58.82219325,2.946281352,Estimable,0.133253153,2019 SW Spring MVW,16to20
+2019,Palouse,alpha lattice,AP Coachman,90.77100163,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,AP Mondovi CL2,81.57725766,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Diva,89.3849691,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Hedge CL ,87.15733369,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,JD,83.62741401,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Louise,93.30568352,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Melba,94.68498772,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Ryan,91.38263694,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,SY Saltese,88.08457418,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Seahawk,97.44173593,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Tekoa,96.13566286,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,WA 8297 CL ,87.59112547,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,WB 1035CL ,78.43028084,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,WB6121,79.69089892,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,WB6341,93.99762279,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,Whit,93.72076002,2.992415248,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Palouse,alpha lattice,YSC 603,89.32998695,2.990335103,Estimable,0.226707373,2019 SW Spring PAL,>20
+2019,Plaza,alpha lattice,AP Coachman,102.6345112,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,AP Mondovi CL2,100.6410864,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Diva,108.7847728,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Hedge CL ,100.4278132,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,JD,91.24018698,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Louise,109.7256258,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Melba,101.9281751,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Ryan,108.0853575,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,SY Saltese,104.8957033,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Seahawk,108.4515687,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Tekoa,109.1594071,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,WA 8297 CL ,105.9501274,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,WB 1035CL ,82.88301864,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,WB6121,100.7733524,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,WB6341,95.89089945,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,Whit,101.4120085,4.843865675,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Plaza,alpha lattice,YSC 603,96.59496502,4.843627054,Estimable,0.043228556,2019 SW Spring PLZ,16to20
+2019,Pullman,alpha lattice,AP Coachman,61.13333207,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,AP Mondovi CL2,62.20000128,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Diva,50.46666916,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Hedge CL ,62.19999889,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,JD,48.20000288,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Louise,53.20000205,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Melba,56.53332866,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Ryan,67.59999714,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,SY Saltese,48.46666514,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Seahawk,71.06666545,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Tekoa,64.4666686,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,WA 8297 CL ,65.00000239,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,WB 1035CL ,49.93333106,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,WB6121,55.46666653,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,WB6341,64.06666314,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,Whit,64.33333444,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Pullman,alpha lattice,YSC 603,60.73333344,2.127519896,Estimable,0.220929007,2019 SW Spring PUL,>20
+2019,Reardan,alpha lattice,AP Coachman,66.62655032,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,AP Mondovi CL2,58.82731934,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Diva,63.2957601,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Hedge CL ,58.35711653,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,JD,58.65581831,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Louise,62.72954893,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Melba,64.77192308,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Ryan,65.68008524,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,SY Saltese,63.66915702,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Seahawk,64.09225383,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Tekoa,69.33749022,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,WA 8297 CL ,64.88403853,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,WB 1035CL ,48.02948403,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,WB6121,59.48423863,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,WB6341,65.8808902,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,Whit,62.12853026,4.104765812,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,Reardan,alpha lattice,YSC 603,62.19897572,4.10155145,Estimable,0.076654337,2019 SW Spring RER,12to16
+2019,St. John,alpha lattice,AP Coachman,75.30292792,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,AP Mondovi CL2,67.45627497,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Diva,74.03591376,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Hedge CL ,71.47526111,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,JD,69.46606324,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Louise,80.30763291,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Melba,76.53802145,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Ryan,70.69679429,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,SY Saltese,78.46622398,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Seahawk,72.61943261,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Tekoa,73.18718953,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,WA 8297 CL ,73.99869428,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,WB 1035CL ,69.57745987,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,WB6121,63.93420355,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,WB6341,78.73584495,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,Whit,72.57912722,3.535190308,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,St. John,alpha lattice,YSC 603,67.46589555,3.532475062,Estimable,0.101533194,2019 SW Spring STJ,16to20
+2019,Walla Walla,alpha lattice,AP Coachman,81.99797684,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,AP Mondovi CL2,75.09099362,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Diva,91.78923162,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Hedge CL ,66.301868,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,JD,57.87058808,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Louise,83.3721992,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Melba,61.90744032,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Ryan,85.59755715,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,SY Saltese,73.24877827,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Seahawk,81.31713363,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Tekoa,84.04928661,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,WA 8297 CL ,83.77274906,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,WB 1035CL ,71.91565862,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,WB6121,68.64516163,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,WB6341,81.81913979,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,Whit,80.66356818,3.855206428,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2019,Walla Walla,alpha lattice,YSC 603,55.36530211,3.852219652,Estimable,0.086007727,2019 SW Spring WAL,16to20
+2020,Almira,alpha lattice,AP Coachman,47.60000028,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,AP Mondovi CL2,39.60000071,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Hedge CL ,51.60000024,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,IDO1404S ,48.46666699,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,JD,46.26666669,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Louise,51.90000006,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Melba,51.93333316,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Roger,55.53333287,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Ryan,54.43333362,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Seahawk,46.13333326,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Tekoa,49.36666684,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,WB 1035CL ,45.89999997,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,WB6121,43.36666708,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,WB6341,50.83333284,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Almira,alpha lattice,Whit,47.06666595,3.049504624,Estimable,0.107532912,2020 SW Spring ALM,12to16
+2020,Bickleton,alpha lattice,AP Coachman,19.85434429,0.835115509,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,AP Mondovi CL2,15.82634737,0.834142057,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Hedge CL ,14.83819656,0.83406841,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,IDO1404S ,16.95278293,0.840737801,Estimable,1.551248917,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,JD,15.40482495,0.835187984,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Louise,17.62964125,0.827666807,Estimable,1.610289224,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Melba,15.30683179,0.834678377,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Roger,15.85760816,0.83471561,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Ryan,17.89479569,0.83469077,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Seahawk,16.0696899,0.827770616,Estimable,1.610289224,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Tekoa,17.14741414,0.834201427,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,WB 1035CL ,15.00896092,0.828057617,Estimable,1.610289224,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,WB6121,14.36608858,0.840613408,Estimable,1.551248917,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,WB6341,15.77094115,0.833986821,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Bickleton,alpha lattice,Whit,15.76606433,0.834662113,Estimable,1.58064433,2020 SW Spring BIK,<12
+2020,Dayton,alpha lattice,AP Coachman,66.38094004,2.417619492,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,AP Mondovi CL2,59.18843684,2.415280753,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Hedge CL ,61.5930492,2.417086263,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,IDO1404S ,63.33356753,2.955395776,Estimable,0.118844607,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,JD,59.63053272,2.408040669,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Louise,55.11394339,2.410052715,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Melba,69.07937229,2.419510295,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Roger,70.88434244,2.407924459,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Ryan,62.7325644,2.407479736,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Seahawk,62.72004582,2.40751267,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Tekoa,59.20791291,2.417840921,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,WB 1035CL ,64.14610334,2.420100586,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,WB6121,65.95323726,2.418815088,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,WB6341,64.04966402,2.421032955,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,Whit,60.69831325,2.413036988,Estimable,0.179531928,2020 SW Spring DTN,16to20
+2020,Dayton,alpha lattice,YSC 603,75.1280785,2.419158393,Estimable,0.177755626,2020 SW Spring DTN,16to20
+2020,Endicott,alpha lattice,AP Coachman,78.24136553,2.761777162,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,AP Mondovi CL2,74.85596065,2.755520356,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Hedge CL ,78.60491733,2.754880577,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,IDO1404S ,82.22437962,2.788234317,Estimable,0.198351241,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,JD,78.45984064,2.762195331,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Louise,86.42040084,2.724738179,Estimable,0.211931137,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Melba,84.22077777,2.759260221,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Roger,79.28392702,2.759197421,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Ryan,81.97871283,2.758958444,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Seahawk,72.38406173,2.725702064,Estimable,0.211931137,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Tekoa,82.60523517,2.756063175,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,WB 1035CL ,80.61614967,2.727004354,Estimable,0.211931137,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,WB6121,71.07825848,2.787010129,Estimable,0.198351241,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,WB6341,82.07694722,2.753906187,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Endicott,alpha lattice,Whit,77.00745168,2.758699583,Estimable,0.205134519,2020 SW Spring END,12to16
+2020,Fairfield,alpha lattice,AP Coachman,72.17232588,2.625871492,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,AP Mondovi CL2,66.02771522,2.623071989,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Hedge CL ,62.5430702,2.622864999,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,IDO1404S ,76.91556544,2.642560447,Estimable,0.155662607,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,JD,66.86310577,2.626081406,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Louise,73.3749258,2.60388623,Estimable,0.161249488,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Melba,77.27234281,2.624605545,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Roger,74.92099443,2.624721383,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Ryan,81.25210284,2.624651834,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Seahawk,74.98277685,2.604174307,Estimable,0.161249488,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Tekoa,70.45182462,2.623236832,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,WB 1035CL ,69.35353344,2.605019097,Estimable,0.161249488,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,WB6121,76.10429062,2.642215679,Estimable,0.155662607,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,WB6341,83.27393421,2.62264661,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Fairfield,alpha lattice,Whit,76.734722,2.624572806,Estimable,0.158443446,2020 SW Spring FAF,>20
+2020,Farmington,alpha lattice,AP Coachman,42.71139804,2.519408836,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,AP Mondovi CL2,51.80261181,2.513663258,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Hedge CL ,51.39435528,2.513085525,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,IDO1404S ,52.69444182,2.544035721,Estimable,0.226026928,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,JD,48.74011561,2.519795626,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Louise,40.29719239,2.484998345,Estimable,0.241096781,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Melba,56.05893114,2.517080789,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Roger,58.75130695,2.51704093,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Ryan,51.65466636,2.51682669,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Seahawk,49.03595337,2.485868774,Estimable,0.241096781,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Tekoa,56.14980138,2.514153941,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,WB 1035CL ,31.74468953,2.48709216,Estimable,0.241096781,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,WB6121,54.39117517,2.542936187,Estimable,0.226026928,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,WB6341,44.56482263,2.512213031,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Farmington,alpha lattice,Whit,50.1876727,2.516591834,Estimable,0.233553232,2020 SW Spring FAR,>20
+2020,Horse Heaven,alpha lattice,AP Coachman,41.52409854,2.509978184,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,AP Mondovi CL2,32.43734692,2.510440046,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Hedge CL ,37.07199458,2.527375256,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,IDO1404S ,38.52452888,2.527380207,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,JD,32.38448244,2.527380207,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Louise,39.2929249,2.510204825,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Melba,35.98132872,2.526668365,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Roger,33.23480297,2.526731418,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Ryan,35.375204,2.527375256,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Seahawk,32.03645885,2.510440046,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Tekoa,42.65526194,2.526668365,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,WB 1035CL ,31.90690456,2.510204825,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,WB6121,30.17288626,2.544390695,Estimable,0.164562004,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,WB6341,36.75480061,2.526731418,Estimable,0.167469114,2020 SW Spring HH,<12
+2020,Horse Heaven,alpha lattice,Whit,33.8800857,2.510440046,Estimable,0.17043251,2020 SW Spring HH,<12
+2020,Lamont,alpha lattice,AP Coachman,46.37994974,2.683969222,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,AP Mondovi CL2,42.51294827,2.682964885,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Hedge CL ,51.20399502,2.682903833,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,IDO1404S ,43.58416864,2.692575706,Estimable,0.142388384,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,JD,47.70834085,2.684049347,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Louise,50.98986748,2.673282496,Estimable,0.144994654,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Melba,54.17092972,2.683489741,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Roger,53.11467107,2.683555609,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Ryan,55.49774471,2.683534755,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Seahawk,52.96411703,2.673352015,Estimable,0.144994654,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Tekoa,55.01343145,2.683004638,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,WB 1035CL ,54.94526123,2.673719595,Estimable,0.144994654,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,WB6121,52.30661385,2.692490383,Estimable,0.142388384,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,WB6341,52.84929774,2.682879282,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lamont,alpha lattice,Whit,53.74102749,2.683519306,Estimable,0.143681965,2020 SW Spring LAM,12to16
+2020,Lind,alpha lattice,AP Coachman,54.74017855,1.227974676,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,AP Mondovi CL2,47.86944896,1.227870703,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Hedge CL ,51.09352635,1.227865209,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,IDO1404S ,52.37101153,1.22945479,Estimable,0.668303768,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,JD,50.37076431,1.227983446,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Louise,53.99267167,1.226247479,Estimable,0.673009077,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Melba,55.15809159,1.227923271,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Roger,46.91179718,1.22793165,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Ryan,49.54956745,1.227929566,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Seahawk,53.9305837,1.226251702,Estimable,0.673009077,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Tekoa,55.9152667,1.227873098,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,WB 1035CL ,43.19350744,1.226295738,Estimable,0.673009077,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,WB6121,45.7766123,1.229448864,Estimable,0.668303768,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,WB6341,45.3474172,1.227867586,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Lind,alpha lattice,Whit,49.20297568,1.227929404,Estimable,0.670632585,2020 SW Spring LND,<12
+2020,Mayview,alpha lattice,AP Coachman,54.69737132,2.975865457,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,AP Mondovi CL2,46.22548438,2.975374736,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Hedge CL ,57.01464263,2.975347495,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,IDO1404S ,53.96269591,2.981431918,Estimable,0.114388756,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,JD,56.24284531,2.975905954,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Louise,48.75296889,2.969206033,Estimable,0.1156267,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Melba,57.06576432,2.97562577,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Roger,51.02936726,2.97566282,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Ryan,54.483105,2.975652993,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Seahawk,57.68752256,2.969231283,Estimable,0.1156267,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Tekoa,52.10116973,2.975389112,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,WB 1035CL ,48.30935623,2.969428235,Estimable,0.1156267,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,WB6121,51.78507826,2.981398967,Estimable,0.114388756,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,WB6341,53.54385529,2.975349821,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Mayview,alpha lattice,Whit,54.08605241,2.975649497,Estimable,0.115002143,2020 SW Spring MVW,16to20
+2020,Palouse,alpha lattice,AP Coachman,67.06650962,3.626322179,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,AP Mondovi CL2,66.26847014,3.62449672,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Hedge CL ,56.26971152,3.624380727,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,IDO1404S ,59.75764317,3.640448433,Estimable,0.078600881,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,JD,65.39038345,3.62646568,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Louise,59.83270061,3.608509288,Estimable,0.080340237,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Melba,65.11008846,3.6254607,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Roger,61.31761736,3.625571079,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Ryan,56.16884166,3.625531991,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Seahawk,57.48306493,3.608650279,Estimable,0.080340237,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Tekoa,73.523411,3.624577429,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,WB 1035CL ,41.93492423,3.609289913,Estimable,0.080340237,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,WB6121,54.11817958,3.640277757,Estimable,0.078600881,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,WB6341,50.25769154,3.624312448,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Palouse,alpha lattice,Whit,57.75194888,3.625497734,Estimable,0.079464804,2020 SW Spring PAL,>20
+2020,Plaza,alpha lattice,AP Coachman,70.55619206,4.40952901,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,AP Mondovi CL2,83.09778259,4.404763318,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Hedge CL ,85.02483175,4.404409743,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,IDO1404S ,88.14683896,4.437802457,Estimable,0.055263648,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,JD,92.92270204,4.409885977,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Louise,73.97037054,4.3722508,Estimable,0.057264923,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Melba,85.11840087,4.407376169,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Roger,91.6795309,4.40757116,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Ryan,87.7067075,4.407452297,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Seahawk,88.82298061,4.372743869,Estimable,0.057264923,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Tekoa,100.6949125,4.405045442,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,WB 1035CL ,50.93638855,4.374177026,Estimable,0.057264923,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,WB6121,91.00063586,4.437212267,Estimable,0.055263648,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,WB6341,62.20702515,4.404033824,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Plaza,alpha lattice,Whit,66.95548345,4.40731689,Estimable,0.056259815,2020 SW Spring PLZ,16to20
+2020,Pullman,alpha lattice,AP Coachman,98.3752381,2.403322772,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,AP Mondovi CL2,91.53047146,2.399870555,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Hedge CL ,92.1345314,2.39959335,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,IDO1404S ,96.61983687,2.421812318,Estimable,0.192013778,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,JD,87.05942586,2.403575013,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Louise,86.07247287,2.37848786,Estimable,0.200420735,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Melba,96.88516318,2.401801565,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Roger,100.4353444,2.401904474,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Ryan,105.3709391,2.401809707,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Seahawk,98.83546398,2.378889084,Estimable,0.200420735,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Tekoa,97.36845396,2.400099586,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,WB 1035CL ,91.25805632,2.379845983,Estimable,0.200420735,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,WB6121,95.36771591,2.421328794,Estimable,0.192013778,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,WB6341,102.6059528,2.399253048,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Pullman,alpha lattice,Whit,98.98788492,2.401698021,Estimable,0.196202475,2020 SW Spring PUL,>20
+2020,Reardan,alpha lattice,AP Coachman,84.78391739,3.461690427,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,AP Mondovi CL2,80.43991425,3.46081297,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Hedge CL ,85.80858864,3.460762143,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,IDO1404S ,91.58874239,3.47028362,Estimable,0.084988463,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,JD,88.65689696,3.461761642,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Louise,90.25434895,3.451217314,Estimable,0.086200644,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Melba,83.80463901,3.461266361,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Roger,88.33724951,3.461328608,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Ryan,100.585647,3.461310828,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Seahawk,93.38341862,3.451270012,Estimable,0.086200644,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Tekoa,98.57861561,3.460843049,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,WB 1035CL ,74.00892508,3.451607027,Estimable,0.086200644,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,WB6121,84.57175895,3.470217297,Estimable,0.084988463,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,WB6341,85.52797684,3.460753825,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,Reardan,alpha lattice,Whit,90.69237671,3.461300951,Estimable,0.085589593,2020 SW Spring RER,12to16
+2020,St. John,alpha lattice,AP Coachman,66.9995813,3.069481597,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,AP Mondovi CL2,65.49415776,3.075139379,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Hedge CL ,63.84754992,3.13388317,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,IDO1404S ,64.19578949,3.134675339,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,JD,66.52594115,3.134675339,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Louise,73.11879217,3.071988262,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Melba,72.92112609,3.127312489,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Roger,78.37051462,3.125699345,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Ryan,73.40235946,3.13388317,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Seahawk,71.31166531,3.075139379,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Tekoa,73.21852659,3.127312489,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,WB 1035CL ,66.28604101,3.071988262,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,WB6121,71.82827507,3.20146975,Estimable,0.128538818,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,WB6341,72.13400963,3.125699345,Estimable,0.134069839,2020 SW Spring STJ,16to20
+2020,St. John,alpha lattice,Whit,70.46698237,3.075139379,Estimable,0.139636987,2020 SW Spring STJ,16to20
+2020,Walla Walla,alpha lattice,AP Coachman,84.90537035,4.501978506,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,AP Mondovi CL2,72.98973485,4.501898956,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Hedge CL ,24.76415069,4.50189502,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,IDO1404S ,26.83833866,4.503904388,Estimable,0.049460632,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,JD,33.09914065,4.501985474,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Louise,93.46281953,4.499825353,Estimable,0.049586289,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Melba,21.97055037,4.501938521,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Roger,78.91004193,4.501945451,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Ryan,86.79848068,4.501943796,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Seahawk,97.00593951,4.499827226,Estimable,0.049586289,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Tekoa,101.6838592,4.501900009,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,WB 1035CL ,90.25590589,4.499863781,Estimable,0.049586289,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,WB6121,80.68296514,4.503901045,Estimable,0.049460632,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,WB6341,93.77263686,4.501899151,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2020,Walla Walla,alpha lattice,Whit,83.59391907,4.50194444,Estimable,0.049522706,2020 SW Spring WAL,16to20
+2021,Bickleton,alpha lattice,AP Coachman,14.14875692,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,AP Mondovi CL2,12.63189767,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Butch CL WA8354 CL ,11.33999639,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Hedge CL ,10.41766517,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,JD,10.78954549,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Louise,12.27327054,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Melba,11.57923841,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Roger,10.08844422,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Ryan,13.41929073,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Seahawk,12.05668599,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,TMC Lochaven,13.45520968,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,Tekoa,13.97448816,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,UI Cookie,10.19278329,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,WA8321,11.72418695,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,WB6121,11.92204257,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,WB6211CLP,11.9313092,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,WB6341,11.40236641,0.92774889,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,YSC 603,9.660646376,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Bickleton,alpha lattice,YSC 605,12.02839298,0.927909471,Estimable,1.206163512,2021 SW Spring BIK,<12
+2021,Endicott,alpha lattice,AP Coachman,24.86272408,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,AP Mondovi CL2,22.09733643,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Butch CL WA8354 CL ,16.51862145,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Hedge CL ,19.96650253,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,JD,19.06581258,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Louise,24.7285043,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Melba,18.95972391,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Roger,16.1300383,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Ryan,23.5044282,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Seahawk,16.55920408,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,TMC Lochaven,21.87658677,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,Tekoa,18.88923936,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,UI Cookie,15.69294822,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,WA8321,23.1197302,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,WB6121,18.46157232,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,WB6211CLP,17.04578168,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,WB6341,19.38972039,1.485552456,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,YSC 603,17.1304594,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Endicott,alpha lattice,YSC 605,15.42583691,1.486124166,Estimable,0.490358046,2021 SW Spring END,12to16
+2021,Fairfield,alpha lattice,AP Coachman,41.33979012,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,AP Mondovi CL2,30.97937389,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Butch CL WA8354 CL ,37.46601862,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Hedge CL ,34.83464021,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,JD,33.75891153,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Louise,36.91990868,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Melba,28.66533804,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Roger,34.31773752,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Ryan,39.44345836,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Seahawk,35.92545027,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,TMC Lochaven,34.16992759,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,Tekoa,36.12106827,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,UI Cookie,30.51304038,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,WA8321,37.85993122,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,WB6121,30.62708233,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,WB6211CLP,33.43599024,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,WB6341,35.35601465,1.144184128,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,YSC 603,28.11724541,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Fairfield,alpha lattice,YSC 605,34.45336274,1.144962534,Estimable,0.908648276,2021 SW Spring FAF,>20
+2021,Farmington,alpha lattice,AP Coachman,44.51311694,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,AP Mondovi CL2,43.42573406,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Butch CL WA8354 CL ,44.90897241,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Hedge CL ,39.84324629,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,JD,38.67264581,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Louise,45.00829663,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Melba,33.8568319,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Roger,45.58149951,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Ryan,43.50202716,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Seahawk,45.36679758,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,TMC Lochaven,38.28329404,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,Tekoa,40.65969517,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,UI Cookie,36.69142639,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,WA8321,48.49320723,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,WB6121,37.39599083,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,WB6211CLP,39.90787929,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,WB6341,40.72188513,1.95936074,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,YSC 603,37.21891695,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Farmington,alpha lattice,YSC 605,41.76383912,1.960305116,Estimable,0.288549686,2021 SW Spring FAR,>20
+2021,Horse Heaven,alpha lattice,AP Coachman,11.41130326,0.581834715,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,AP Mondovi CL2,11.80330394,0.582055595,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Butch CL WA8354 CL ,8.295964393,0.580572529,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Hedge CL ,8.17226256,0.582583032,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,JD,8.765725547,0.580139278,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Louise,8.786079391,0.580531808,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Melba,9.35403196,0.586770627,Estimable,3.479398988,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Roger,8.96728228,0.586045813,Estimable,3.479398988,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Ryan,8.700160748,0.580125831,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Seahawk,10.21325902,0.580117607,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,TMC Lochaven,10.41134545,0.580118078,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,Tekoa,12.08692125,0.581687713,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,UI Cookie,7.363072301,0.586919618,Estimable,3.479398988,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,WA8321,9.793462242,0.580184102,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,WB6121,7.112715508,0.580122881,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,WB6211CLP,8.76492746,0.581498563,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,WB6341,9.607566971,0.700776854,Estimable,2.372975374,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,YSC 603,7.39255688,0.5805238,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Horse Heaven,alpha lattice,YSC 605,8.514820931,0.580593924,Estimable,3.568482866,2021 SW Spring HH,<12
+2021,Lamont,alpha lattice,AP Coachman,16.51282167,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,AP Mondovi CL2,15.28199276,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Butch CL WA8354 CL ,15.20506311,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Hedge CL ,14.20030352,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,JD,14.02198609,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Louise,16.28048528,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Melba,14.61056639,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Roger,15.4181657,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Ryan,19.97158686,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Seahawk,15.59500474,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,TMC Lochaven,18.19860738,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,Tekoa,13.8562754,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,UI Cookie,15.15759565,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,WA8321,18.41913278,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,WB6121,16.35869316,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,WB6211CLP,13.33569709,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,WB6341,16.5510138,1.089407989,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,YSC 603,16.93795023,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lamont,alpha lattice,YSC 605,14.67498238,1.090214485,Estimable,1.040737775,2021 SW Spring LAM,12to16
+2021,Lind,alpha lattice,AP Coachman,6.631632035,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,AP Mondovi CL2,6.993782759,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Butch CL WA8354 CL ,4.925146399,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Hedge CL ,5.532837261,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,JD,4.386173794,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Louise,7.757802668,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Melba,6.208268201,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Roger,5.841960298,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Ryan,7.724826809,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Seahawk,5.36243033,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,TMC Lochaven,5.065393538,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,Tekoa,7.527638518,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,UI Cookie,4.149530305,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,WA8321,5.671297432,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,WB6121,5.349336344,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,WB6211CLP,4.714077679,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,WB6341,6.928636253,0.62229161,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,YSC 603,5.363445173,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Lind,alpha lattice,YSC 605,5.610418068,0.622759199,Estimable,3.218625672,2021 SW Spring LND,<12
+2021,Mayview,alpha lattice,AP Coachman,28.39935839,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,AP Mondovi CL2,21.45145199,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Butch CL WA8354 CL ,22.26442711,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Hedge CL ,25.78382269,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,JD,27.33907186,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Louise,27.01985086,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Melba,25.54279063,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Roger,24.04624843,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Ryan,27.27936342,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Seahawk,28.10099189,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,TMC Lochaven,25.46741449,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,Tekoa,24.9692774,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,UI Cookie,25.23769205,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,WA8321,27.54995357,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,WB6121,25.246759,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,WB6211CLP,24.03510838,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,WB6341,23.87094388,1.913794172,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,YSC 603,19.46764097,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Mayview,alpha lattice,YSC 605,30.83335915,1.915348342,Estimable,0.372377354,2021 SW Spring MVW,16to20
+2021,Palouse,alpha lattice,AP Coachman,47.84173409,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,AP Mondovi CL2,39.3341286,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Butch CL WA8354 CL ,41.97841381,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Hedge CL ,43.92598937,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,JD,39.54161794,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Louise,34.12600813,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Melba,41.05777138,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Roger,42.3871535,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Ryan,47.64375541,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Seahawk,47.27328144,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,TMC Lochaven,44.27294746,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,Tekoa,48.62766308,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,UI Cookie,41.31980399,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,WA8321,47.26522906,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,WB6121,40.73713147,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,WB6211CLP,42.36350046,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,WB6341,44.33878467,2.470102365,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,YSC 603,38.54467814,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Palouse,alpha lattice,YSC 605,41.4455073,2.472013987,Estimable,0.208842397,2021 SW Spring PAL,>20
+2021,Plaza,alpha lattice,AP Coachman,39.5752676,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,AP Mondovi CL2,29.36507583,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Butch CL WA8354 CL ,22.36296915,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Hedge CL ,24.95029891,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,JD,27.91585139,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Louise,31.64591779,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Melba,26.4675194,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Roger,25.51842626,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Ryan,28.33540911,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Seahawk,26.95553723,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,TMC Lochaven,27.0960353,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,Tekoa,31.1540651,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,UI Cookie,22.83778661,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,WA8321,25.41652964,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,WB6121,26.05015557,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,WB6211CLP,22.62785724,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,WB6341,28.41354507,2.965395405,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,YSC 603,15.78168995,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Plaza,alpha lattice,YSC 605,18.53301853,2.967465633,Estimable,0.136592462,2021 SW Spring PLZ,16to20
+2021,Pullman,alpha lattice,AP Coachman,35.07907212,1.300402056,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,AP Mondovi CL2,34.94971191,1.309856982,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Butch CL WA8354 CL ,38.85809713,1.314893363,Estimable,0.724494009,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Hedge CL ,34.57386243,1.305845536,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,JD,31.08111309,1.569633253,Estimable,0.495452087,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Louise,29.04328807,1.569460806,Estimable,0.495452087,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Melba,32.20776014,1.301634182,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Roger,33.34540247,1.316387523,Estimable,0.724494009,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Ryan,40.41881767,1.300603501,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Seahawk,38.60845931,1.307553216,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,TMC Lochaven,37.87735982,1.304134655,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,Tekoa,37.80849748,1.304541961,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,UI Cookie,35.96823838,1.31693185,Estimable,0.724494009,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,WA8321,34.69202174,1.315176371,Estimable,0.724494009,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,WB6121,37.06450763,1.300483099,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,WB6211CLP,34.71578396,1.303743892,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,WB6341,36.20633404,1.300591825,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,YSC 603,33.22378059,1.302038333,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Pullman,alpha lattice,YSC 605,39.19539639,1.304517392,Estimable,0.744698962,2021 SW Spring PUL,>20
+2021,Reardan,alpha lattice,AP Coachman,19.46847633,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,AP Mondovi CL2,17.67292963,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Butch CL WA8354 CL ,18.29132114,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Hedge CL ,15.82506614,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,JD,16.04403665,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Louise,17.8404298,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Melba,14.69303231,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Roger,17.12739018,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Ryan,19.02026068,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Seahawk,16.6457239,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,TMC Lochaven,17.75080176,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,Tekoa,20.60927045,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,UI Cookie,17.1918779,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,WA8321,18.21950326,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,WB6121,16.35862497,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,WB6211CLP,15.67658902,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,WB6341,18.26177618,1.4323288,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,YSC 603,13.85637931,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,Reardan,alpha lattice,YSC 605,18.33574688,1.43294899,Estimable,0.533346942,2021 SW Spring RER,12to16
+2021,St. John,alpha lattice,AP Coachman,31.3667626,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,AP Mondovi CL2,25.38812222,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Butch CL WA8354 CL ,27.15888198,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Hedge CL ,28.86384659,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,JD,24.95766416,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Louise,37.08119978,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Melba,28.09877073,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Roger,29.34502249,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Ryan,31.14270183,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Seahawk,26.31976639,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,TMC Lochaven,30.14325799,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,Tekoa,28.59569031,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,UI Cookie,26.24212394,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,WA8321,32.70593835,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,WB6121,23.77411109,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,WB6211CLP,24.4183368,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,WB6341,30.04262613,1.874430382,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,YSC 603,20.61587686,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,St. John,alpha lattice,YSC 605,25.56366664,1.875865124,Estimable,0.359407517,2021 SW Spring STJ,16to20
+2021,Walla Walla,alpha lattice,AP Coachman,24.90486563,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,AP Mondovi CL2,23.58561365,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Butch CL WA8354 CL ,21.40985953,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Hedge CL ,23.75512809,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,JD,19.26073131,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Louise,24.63234249,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Melba,20.10762042,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Roger,23.6477467,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Ryan,28.06451894,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Seahawk,20.23044862,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,TMC Lochaven,23.9571082,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,Tekoa,23.764608,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,UI Cookie,22.37824005,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,WA8321,22.16345838,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,WB6121,26.26201354,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,WB6211CLP,22.11791798,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,WB6341,23.54133666,1.542816676,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,YSC 603,20.78042124,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2021,Walla Walla,alpha lattice,YSC 605,22.13585784,1.543525915,Estimable,0.462721557,2021 SW Spring WAL,16to20
+2022,Almira,alpha lattice,AP Coachman,41.96259624,3.750758807,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,AP Mondovi CL2,49.90707315,3.751145921,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Butch CL WA8354 CL ,42.85089641,3.750727753,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Hedge CL ,41.13311938,3.75075877,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,IDO1404S ,36.13130977,3.752435115,Estimable,0.071277663,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,JD,35.42279043,3.750758792,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Louise,41.30695858,3.751195067,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Melba,38.78189328,3.750759291,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Roger,42.54136223,3.752436544,Estimable,0.071277663,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Ryan,49.28163494,4.620554814,Estimable,0.047026411,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Seahawk,40.61606073,3.750727044,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,TMC Lochaven,45.08369526,3.750758612,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,Tekoa,43.08724059,3.750758784,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,UI Cookie,40.96355227,3.750727233,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,WA8321,40.92113563,3.750758763,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,WB6121,48.11257834,3.751128006,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,WB6211CLP,37.76716247,3.750727754,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Almira,alpha lattice,YSC 605,44.57913465,3.75117783,Estimable,0.071368246,2022 SW Spring ALM,12to16
+2022,Bickleton,alpha lattice,AP Coachman,35.49022795,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,AP Mondovi CL2,34.10119758,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Butch CL WA8354 CL ,28.90423313,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Hedge CL ,32.23642115,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,IDO1404S ,35.30185242,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,JD,32.31906049,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Louise,34.11332162,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Melba,31.66519332,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Roger,34.14901655,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Ryan,35.05109325,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Seahawk,32.91145538,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,TMC Lochaven,34.89817035,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,Tekoa,33.32775345,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,UI Cookie,31.59542656,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,WA8321,36.07265677,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,WB6121,31.85969283,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,WB6211CLP,31.37052739,1.543332333,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Bickleton,alpha lattice,YSC 605,34.8790751,1.544100325,Estimable,0.467046829,2022 SW Spring BIK,<12
+2022,Dayton,alpha lattice,AP Coachman,49.76052642,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,AP Mondovi CL2,47.53923947,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Butch CL WA8354 CL ,57.77504584,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Hedge CL ,39.91414778,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,IDO1404S ,49.49617514,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,JD,41.71267899,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Louise,41.08686376,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Melba,49.61113256,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Roger,57.0959655,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Ryan,57.97844425,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Seahawk,50.30350011,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,TMC Lochaven,55.5669016,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,Tekoa,49.82396507,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,UI Cookie,56.71406039,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,WA8321,52.3214976,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,WB6121,55.2540849,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,WB6211CLP,47.31178137,2.650855292,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Dayton,alpha lattice,YSC 605,57.72819855,2.651998652,Estimable,0.155649935,2022 SW Spring DTN,16to20
+2022,Endicott,alpha lattice,AP Coachman,56.1571166,3.217875303,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,AP Mondovi CL2,51.70984623,3.215454632,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Butch CL WA8354 CL ,55.50434762,3.215460184,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Hedge CL ,55.53911921,3.215818672,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,IDO1404S ,55.15943071,3.217910447,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,JD,53.06978703,3.217989561,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Louise,54.91452444,3.215835547,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Melba,55.30203796,3.217998606,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Roger,62.83827047,3.951599546,Estimable,0.065756103,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Ryan,56.71376124,3.22751397,Estimable,0.098696005,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Seahawk,54.83527726,3.220394382,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,TMC Lochaven,52.39474655,3.225687732,Estimable,0.098696005,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,Tekoa,56.2140582,3.227011784,Estimable,0.098696005,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,UI Cookie,50.22365676,3.217845107,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,WA8321,57.95222133,3.218510956,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,WB6121,55.18207001,3.224298931,Estimable,0.098696005,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,WB6211CLP,49.92157365,3.215438897,Estimable,0.099428628,2022 SW Spring EDT,12to16
+2022,Endicott,alpha lattice,YSC 605,56.45243463,3.225161279,Estimable,0.098696005,2022 SW Spring EDT,12to16
+2022,Fairfield,alpha lattice,AP Coachman,65.31916191,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,AP Mondovi CL2,60.20191692,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Butch CL WA8354 CL ,70.83314613,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Hedge CL ,67.06615168,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,IDO1404S ,67.98249831,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,JD,66.08530168,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Louise,63.42051866,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Melba,68.52807188,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Roger,63.47967982,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Ryan,71.18053632,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Seahawk,68.56766243,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,TMC Lochaven,66.53584147,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,Tekoa,68.59669411,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,UI Cookie,66.60078973,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,WA8321,65.44654093,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,WB6121,63.70463717,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,WB6211CLP,60.13259753,2.928301294,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Fairfield,alpha lattice,YSC 605,65.77182442,2.930439023,Estimable,0.142946299,2022 SW Spring FAF,>20
+2022,Farmington,alpha lattice,AP Coachman,87.87618244,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,AP Mondovi CL2,92.28055826,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Butch CL WA8354 CL ,86.58623566,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Hedge CL ,90.065216,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,IDO1404S ,96.01184064,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,JD,95.31999925,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Louise,96.29845349,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Melba,97.81809601,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Roger,95.9302246,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Ryan,99.58237765,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Seahawk,93.7665901,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,TMC Lochaven,87.72953082,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,Tekoa,99.61649458,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,UI Cookie,95.01916461,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,WA8321,95.40317928,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,WB6121,84.65104433,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,WB6211CLP,87.6024352,2.268434312,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Farmington,alpha lattice,YSC 605,99.20527338,2.27027986,Estimable,0.295894833,2022 SW Spring FAR,>20
+2022,Horse Heaven,alpha lattice,AP Coachman,33.32135719,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,AP Mondovi CL2,31.56350925,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Butch CL WA8354 CL ,28.34424531,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Hedge CL ,29.04102372,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,IDO1404S ,29.99164583,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,JD,26.53333753,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Louise,33.63132239,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Melba,33.17860078,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Roger,26.27568293,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Ryan,29.93848195,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Seahawk,30.19737511,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,TMC Lochaven,31.84102888,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,Tekoa,32.86036832,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,UI Cookie,29.43894242,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,WA8321,31.40062085,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,WB6121,28.06804808,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,WB6211CLP,28.76524423,2.074254378,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Horse Heaven,alpha lattice,YSC 605,28.53142079,2.074884942,Estimable,0.247307369,2022 SW Spring HH,<12
+2022,Lamont,alpha lattice,AP Coachman,42.6727184,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,AP Mondovi CL2,46.23811045,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Butch CL WA8354 CL ,54.09061374,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Hedge CL ,48.12952938,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,IDO1404S ,41.91064058,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,JD,44.24220543,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Louise,43.20634002,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Melba,46.49039343,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Roger,55.57655595,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Ryan,51.81960892,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Seahawk,51.16885875,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,TMC Lochaven,46.40881232,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,Tekoa,44.51933185,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,UI Cookie,52.3949429,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,WA8321,47.2316666,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,WB6121,43.57936775,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,WB6211CLP,41.7886022,3.403902137,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lamont,alpha lattice,YSC 605,49.64798976,3.405851312,Estimable,0.098215152,2022 SW Spring LAM,12to16
+2022,Lind,alpha lattice,AP Coachman,31.5463584,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,AP Mondovi CL2,26.3443206,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Butch CL WA8354 CL ,25.16257683,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Hedge CL ,30.25943979,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,IDO1404S ,34.145624,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,JD,28.47885415,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Louise,29.2020985,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Melba,32.17227463,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Roger,27.88244876,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Ryan,29.22027223,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Seahawk,29.33876194,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,TMC Lochaven,25.1963057,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,Tekoa,31.2937247,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,UI Cookie,27.14836766,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,WA8321,29.46208773,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,WB6121,25.06127484,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,WB6211CLP,24.92226474,1.1046998,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Lind,alpha lattice,YSC 605,30.06804403,1.104938808,Estimable,0.857468844,2022 SW Spring LND,<12
+2022,Mayview,alpha lattice,AP Coachman,44.60376642,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,AP Mondovi CL2,44.75780536,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Butch CL WA8354 CL ,47.81974702,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Hedge CL ,43.74941404,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,IDO1404S ,51.58140079,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,JD,40.13983298,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Louise,40.42846644,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Melba,50.82407824,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Roger,53.11610887,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Ryan,54.66705888,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Seahawk,51.18745203,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,TMC Lochaven,47.62082323,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,Tekoa,42.04856498,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,UI Cookie,52.70847434,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,WA8321,53.7912556,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,WB6121,43.87272705,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,WB6211CLP,41.99500499,1.725529341,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Mayview,alpha lattice,YSC 605,53.93298959,1.726221344,Estimable,0.364768485,2022 SW Spring MVW,16to20
+2022,Palouse,alpha lattice,AP Coachman,80.37581778,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,AP Mondovi CL2,79.29587693,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Butch CL WA8354 CL ,88.3681626,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Hedge CL ,90.15996104,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,IDO1404S ,84.53403741,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,JD,89.69569731,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Louise,81.00765008,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Melba,89.8848919,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Roger,89.38388075,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Ryan,98.38355013,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Seahawk,97.43102712,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,TMC Lochaven,88.84678242,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,Tekoa,92.83281262,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,UI Cookie,88.13782846,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,WA8321,96.8205806,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,WB6121,86.58646766,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,WB6211CLP,89.29473987,2.128448774,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Palouse,alpha lattice,YSC 605,90.06004961,2.129994387,Estimable,0.269838362,2022 SW Spring PAL,>20
+2022,Plaza,alpha lattice,AP Coachman,74.63390588,3.198621611,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,AP Mondovi CL2,69.14005016,3.1973412,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Butch CL WA8354 CL ,74.75026432,3.197256531,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Hedge CL ,72.33929217,3.198512802,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,IDO1404S ,69.00197089,3.197341025,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,JD,65.73477158,3.203522929,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Louise,68.67226496,3.198489294,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Melba,67.6463287,3.198518753,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Roger,67.57541635,3.197186254,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Ryan,71.84615023,3.223297818,Estimable,0.104620997,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Seahawk,73.87132016,3.203433891,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,TMC Lochaven,67.01644999,3.198808981,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,Tekoa,79.40854944,3.203149522,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,UI Cookie,77.20847114,3.203034048,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,WA8321,68.9056598,3.205594439,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,WB6121,64.28689459,3.197216177,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,WB6211CLP,63.17499941,3.19724004,Estimable,0.106408905,2022 SW Spring PLZ,16to20
+2022,Plaza,alpha lattice,YSC 605,64.98395195,3.221314666,Estimable,0.104620997,2022 SW Spring PLZ,16to20
+2022,Pullman,alpha lattice,AP Coachman,77.3816509,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,AP Mondovi CL2,76.12941987,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Butch CL WA8354 CL ,86.27417696,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Hedge CL ,76.87037644,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,IDO1404S ,77.23167329,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,JD,73.90434434,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Louise,68.85853532,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Melba,81.65096811,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Roger,89.23672043,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Ryan,88.53263293,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Seahawk,84.36930039,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,TMC Lochaven,82.69185154,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,Tekoa,89.35466246,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,UI Cookie,85.94094605,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,WA8321,85.63066899,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,WB6121,79.7045569,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,WB6211CLP,78.69747032,3.283759815,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,Pullman,alpha lattice,YSC 605,89.56079843,3.285451654,Estimable,0.103675753,2022 SW Spring PUL,>20
+2022,St. John,alpha lattice,AP Coachman,64.20109856,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,AP Mondovi CL2,58.37956733,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Butch CL WA8354 CL ,68.00103292,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Hedge CL ,63.09376,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,IDO1404S ,56.28437035,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,JD,56.32263587,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Louise,56.56158432,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Melba,59.28778498,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Roger,63.49546025,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Ryan,64.41515358,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Seahawk,68.63725836,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,TMC Lochaven,58.9069009,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,Tekoa,62.85102511,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,UI Cookie,67.94907424,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,WA8321,60.2580354,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,WB6121,63.69287819,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,WB6211CLP,57.21360348,2.131933766,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,St. John,alpha lattice,YSC 605,66.07681197,2.133416658,Estimable,0.263883304,2022 SW Spring STJ,16to20
+2022,Walla Walla,alpha lattice,AP Coachman,91.49808762,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,AP Mondovi CL2,92.6697598,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Butch CL WA8354 CL ,101.0985104,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Hedge CL ,91.3679302,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,IDO1404S ,96.68704185,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,JD,87.40236871,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Louise,89.99506937,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Melba,94.30425557,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Roger,98.81782116,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Ryan,110.1237628,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Seahawk,104.4935372,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,TMC Lochaven,94.32105085,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,Tekoa,102.2312997,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,UI Cookie,100.7545403,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,WA8321,95.96041772,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,WB6121,100.2225064,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,WB6211CLP,90.45582711,2.307883897,Estimable,0.192915348,2022 SW Spring WAL,16to20
+2022,Walla Walla,alpha lattice,YSC 605,108.8694246,2.308153236,Estimable,0.192915348,2022 SW Spring WAL,16to20
